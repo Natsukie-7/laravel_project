@@ -20,6 +20,6 @@ esses números e exibir o resultado.</h1>
 </form>
 
 @isset($valor)
-<p class="text-sucess">O valor da subtração é {{ $valor }}</p>
+<p class="text-sucess">O valor da multiplicação é {{ $valor }}</p>
 @endisset
 @endsection
